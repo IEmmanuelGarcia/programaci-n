@@ -43,3 +43,26 @@ let edad = 37;
     console.log("Local: ", userName , edad);
 }
 //console.log("Global: " , edad);
+//Tipos de datos
+//Number
+let age = 32; //Type number | int = entero
+let average = 47.7; //Type number | float = decimal
+//String
+// Comillas dobles
+let user ="emmaPrograming"  //Type string | cadena de texto || caracter
+let char = 'e' //Type string | cadena de texto || caracter
+
+// Comillas simples
+let name = 'Emma' //Type string | cadena de texto || caracter
+
+//Backticks o Template literalsc|| template strings
+let lastName = `Garcia
+                Es
+                un
+                texto
+                literal`
+let errors = 4;
+
+let message = `Usted tiene ${errors} errores para solucionar`
+
+console.log(message)
