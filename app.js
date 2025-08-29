@@ -65,4 +65,55 @@ let errors = 4;
 
 let message = `Usted tiene ${errors} errores para solucionar`
 
-console.log(message)
+let msg = "Usted tiene " + errors + " errores para solucionar"
+
+
+//OPERADORES
+    //Aritmeticos
+    const suma = 3 + 3; //6
+    const resta = 3 - 3; //0
+    const multiplicacion = 3 * 3; //9
+    const division = 3 / 3; //1
+    const modulo = 10 % 3; //1
+
+
+let a = 3;
+const b = '3';
+const c = 5;
+
+// Comparacion
+
+// `==` comparacion (solo valor)
+// `===` comparacion estricta (valor y tipo de dato)
+
+//Distinto de
+// `!=` diferente (solo valor)
+// `!==` diferente estricto (valor y tipo de dato)
+const diferente = a != b; //false
+const diferenteEstricto = a !== b; //true
+
+
+//Type Booleano = true o false
+const resultado = a == b; //true (compara valor)
+
+
+// `=` es asignacion
+const d = `un valor`;
+
+// MAyor y menor que
+// `>` mayor que
+// `<` menor que
+// `>=` mayor o igual que
+// `<=` menor o igual que
+const resultadoMayor = a > c; //false
+const resultadoMenor = a < c; //true
+const resultadoMayorIgual = a >= b; //true
+const resultadoMenorIgual = a <= c; //true
+
+//De asignacion
+a = 3;
+//a += 2;
+//Aumentar y disminuir
+//a++; //a = a + 1
+a--; //a = a - 1
+console.log(a);
